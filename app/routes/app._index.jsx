@@ -135,6 +135,12 @@ export default function Index() {
           >
             Generate a product
           </s-button>
+          <s-button
+            onClick={()=> shopify.intents.invoke?.("create:shopify/discount")}
+            {...(isLoading ? { loading: true } : {})}
+          >
+            Generate a discount
+          </s-button>
           {fetcher.data?.product && (
             <s-button
               onClick={() => {
